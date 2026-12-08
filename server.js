@@ -13,14 +13,14 @@ app.get("/api/health", (_req, res) => {
     name: "TRADESTEP",
     status: "online",
     mode: "educational-simulation",
-    liveTrading: false
+    markets: ["India (NSE/BSE examples)", "United States (US examples)"]
   });
 });
 
-app.get("*", (_req, res) => {
+app.use((_req, res) => {
   res.sendFile(path.join(__dirname, "public", "index.html"));
 });
 
-app.listen(PORT, "0.0.0.0", () => {
+app.listen(PORT, () => {
   console.log(`TRADESTEP is running at http://localhost:${PORT}`);
 });

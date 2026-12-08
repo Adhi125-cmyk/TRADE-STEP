@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Learn the Indian stock market step by step. Build knowledge, practise with virtual money and grow your confidence.">
+  <title>TRADESTEP — Learn. Practise. Progress.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="overview">
+        <span class="brand-mark">T<span>V</span></span>
+        <span><b>TRADESTEP</b><small>LEARN THE MARKETS</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-link active" data-page="overview"><span>◫</span> Overview</button>
+        <button class="nav-link" data-page="learn"><span>▤</span> Learning path <i class="nav-count">10</i></button>
+        <button class="nav-link" data-page="practice"><span>⌁</span> Practice trading</button>
+        <button class="nav-link" data-page="portfolio"><span>◷</span> My portfolio</button>
+        <button class="nav-link" data-page="videos"><span>▷</span> Video academy</button>
+        <button class="nav-link" data-page="guidance"><span>◎</span> Expert guidance</button>
+        <button class="nav-link" data-page="support"><span>✳</span> Help & support</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="mentor-card">
+          <div class="mentor-icon">✦</div>
+          <b>Small steps. Strong habits.</b>
+          <p>Learn to understand risk before you take it.</p>
+          <button class="text-button" data-page="learn">Explore your path <span>↗</span></button>
+        </div>
+        <div class="profile-mini">
+          <div class="avatar">A</div><div><b id="profileName">Aarav Learner</b><small>Starter account</small></div>
+          <span class="more">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <b id="pageCrumb">Overview</b></div>
+        <div class="top-actions">
+          <span class="market-status"><i></i> Learning mode</span>
+          <button class="icon-button" id="helpQuick" aria-label="Help">?</button>
+          <div class="avatar small-avatar">A</div>
+        </div>
+      </header>
+
+      <section class="page active" id="page-overview">
+        <div class="welcome-row">
+          <div><div class="eyebrow"><span class="spark">✦</span> YOUR FINANCIAL LEARNING JOURNEY</div>
+            <h1>Good morning, <span id="welcomeName">Aarav</span>.</h1>
+            <p class="subhead">The market rewards preparation. Let's build yours, one smart step at a time.</p>
+          </div>
+          <button class="primary-button" data-page="learn">Continue learning <span>→</span></button>
+        </div>
+
+        <div class="hero-panel">
+          <div class="hero-copy">
+            <div class="pill"><span class="pulse-dot"></span> YOUR JOURNEY STARTS HERE</div>
+            <h2>Confidence is built.<br><em>Not guessed.</em></h2>
+            <p>Learn the fundamentals, practise with virtual money and develop a process you can trust.</p>
+            <button class="light-button" data-page="learn">Explore learning path <span>↗</span></button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="orb-core"><span>₹</span></div>
+            <div class="float-tag tag-one">KNOWLEDGE <b>↗</b></div>
+            <div class="float-tag tag-two">DISCIPLINE <b>✦</b></div>
+            <div class="float-tag tag-three">PRACTICE <b>✓</b></div>
+            <div class="chart-line"></div>
+          </div>
+        </div>
+
+        <div class="stat-grid">
+          <article class="stat-card"><div class="stat-top"><span>Learning progress</span><span class="stat-icon violet">▤</span></div><strong id="progressPercent">0%</strong><div class="progress-track"><span id="progressBar" style="width:0%"></span></div><small id="progressCaption">Start your first lesson</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Practice wallet</span><span class="stat-icon mint">₹</span></div><strong id="walletValue">₹10,000</strong><small class="positive">Virtual funds · Not real money</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Current stage</span><span class="stat-icon amber">✦</span></div><strong id="levelValue">Level 01</strong><small id="levelCaption">Market explorer · ₹100–₹200</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Practice orders</span><span class="stat-icon blue">⌁</span></div><strong id="orderCount">0</strong><small>Virtual orders placed</small></article>
+        </div>
+
+        <div class="content-grid">
+          <section class="panel journey-panel">
+            <div class="section-heading"><div><div class="eyebrow">YOUR NEXT MOVE</div><h3>Learning roadmap</h3></div><button class="subtle-button" data-page="learn">View all <span>→</span></button></div>
+            <div class="roadmap" id="roadmapPreview"></div>
+          </section>
+          <section class="panel daily-panel">
+            <div class="section-heading"><div><div class="eyebrow">TODAY'S FOCUS</div><h3>Build your edge</h3></div><span class="round-icon">✦</span></div>
+            <div class="focus-illustration"><div class="focus-ring">01</div><div><b>Understand before you invest.</b><p>Learn what a share represents and why its price changes.</p></div></div>
+            <div class="focus-footer"><span>Recommended · 12 min</span><button class="arrow-button" data-page="learn">→</button></div>
+          </section>
+        </div>
+        <div class="disclaimer-strip"><span>ⓘ</span><p><b>Learning environment only.</b> Prices and trades shown here are simulated examples, not live market data or investment advice.</p></div>
+      </section>
+
+      <section class="page" id="page-learn">
+        <div class="page-heading"><div class="eyebrow">THE KNOWLEDGE HUB</div><h1>Your learning path</h1><p class="subhead">Ten clear modules. One skill at a time. No prior experience required.</p></div>
+        <div class="learning-banner"><div><span class="pill">BEGINNER → CONFIDENT LEARNER</span><h2>Learn the language<br>of the markets.</h2><p>Complete a lesson, check your understanding and apply the idea in the simulator.</p></div><div class="banner-number">10<span>MODULES</span></div></div>
+        <div class="module-list" id="moduleList"></div>
+      </section>
+
+      <section class="page" id="page-practice">
+        <div class="page-heading"><div class="eyebrow">SIMULATED MARKET LAB</div><h1>Practice trading</h1><p class="subhead">Use virtual funds to learn how orders, holdings and risk work. No real money is involved.</p></div>
+        <div class="practice-top-grid">
+          <div class="wallet-card"><span>AVAILABLE VIRTUAL CASH</span><strong id="practiceWallet">₹10,000</strong><small>Demo wallet · Resets only if you choose</small></div>
+          <div class="level-card"><div><span>YOUR CURRENT STAGE</span><h2 id="practiceLevel">Level 01 · Explorer</h2><p id="practiceBand">Eligible illustrative share-price band: ₹100–₹200</p><p class="muted">Complete all 10 learning modules to unlock unrestricted virtual buying and selling across the simulator.</p></div><div class="level-medal">✦</div></div>
+        </div>
+        <div class="trade-layout">
+          <section class="panel market-panel"><div class="section-heading"><div><div class="eyebrow">WATCHLIST</div><h3>Explore instruments</h3></div><span class="demo-label">DEMO PRICES</span></div>
+            <div class="market-table-wrap"><table class="market-table"><thead><tr><th>Company / symbol</th><th>Demo price</th><th>Day move</th><th></th></tr></thead><tbody id="marketRows"></tbody></table></div>
+          </section>
+          <section class="panel order-panel"><div class="section-heading"><div><div class="eyebrow">ORDER TICKET</div><h3>Place a practice order</h3></div><span class="order-symbol">⌁</span></div>
+            <div class="selected-stock" id="selectedStock"><div class="stock-logo">N</div><div><b>Northstar Foods</b><small>NSTAR · DEMO</small></div><strong>₹148.50</strong></div>
+            <label class="field-label">Order type</label><div class="order-toggle"><button class="active" data-order="buy">Buy</button><button data-order="sell">Sell</button></div>
+            <label class="field-label" for="quantity">Quantity</label><div class="quantity-control"><button id="qtyMinus">−</button><input id="quantity" type="number" min="1" max="999" value="1"><button id="qtyPlus">+</button></div>
+            <div class="order-summary"><div><span>Estimated value</span><b id="estimatedValue">₹148.50</b></div><div><span>Available cash</span><b id="orderCash">₹10,000</b></div></div>
+            <button class="primary-button full-button" id="placeOrder">Place virtual buy order <span>→</span></button>
+            <p class="micro-note">Illustrative prices only. Orders are recorded locally in this browser.</p>
+            <div class="notice-box" id="orderNotice" aria-live="polite">Select a company to view its demo price and practise an order.</div>
+          </section>
+        </div>
+        <div class="disclaimer-strip"><span>ⓘ</span><p>Level limits are practice constraints based on illustrative per-share prices, not a measure of safety. A ₹100 share can be riskier than a ₹1,000 share.</p></div>
+      </section>
+
+      <section class="page" id="page-portfolio">
+        <div class="page-heading"><div class="eyebrow">YOUR PRACTICE RECORD</div><h1>My portfolio</h1><p class="subhead">Review virtual holdings and learn how your practice decisions add up.</p></div>
+        <div class="portfolio-stats"><div class="stat-card"><small>Virtual cash</small><strong id="portfolioCash">₹10,000</strong></div><div class="stat-card"><small>Holdings value</small><strong id="holdingsValue">₹0</strong></div><div class="stat-card"><small>Total practice value</small><strong id="totalValue">₹10,000</strong></div></div>
+        <section class="panel table-panel"><div class="section-heading"><div><div class="eyebrow">POSITIONS</div><h3>Your holdings</h3></div><button class="subtle-button" data-page="practice">Practice a trade →</button></div><div id="holdingsTable"></div></section>
+        <section class="panel table-panel"><div class="section-heading"><div><div class="eyebrow">ACTIVITY</div><h3>Order history</h3></div></div><div id="ordersTable"></div></section>
+      </section>
+
+      <section class="page" id="page-videos">
+        <div class="page-heading"><div class="eyebrow">WATCH · PAUSE · PRACTISE</div><h1>Video academy</h1><p class="subhead">A structured video classroom for learning the Indian market in plain English.</p></div>
+        <div class="video-feature"><div class="video-play">▷</div><div><span class="pill">10-VIDEO MASTERCLASS</span><h2>The complete Indian<br>stock market masterclass</h2><p>From absolute beginner to informed, independent learner.</p><button class="light-button" data-page="learn">Explore course modules →</button></div></div>
+        <div class="video-grid" id="videoGrid"></div>
+        <div class="disclaimer-strip"><span>ⓘ</span><p>Video cards are course placeholders in this prototype. Add your own hosted lesson URLs or embed codes before launch; no videos are being streamed yet.</p></div>
+      </section>
+
+      <section class="page" id="page-guidance">
+        <div class="page-heading"><div class="eyebrow">LEARN WITH HUMAN SUPPORT</div><h1>Expert guidance</h1><p class="subhead">Ask for help understanding concepts, using the platform or planning your learning routine.</p></div>
+        <div class="guidance-grid"><div class="guidance-intro"><div class="guidance-symbol">◎</div><h2>You don't have to figure it all out alone.</h2><p>Request a learning session with a mentor. Sessions in this demo are requests only and are not confirmed bookings.</p><ul><li>Concept clarification</li><li>Platform walkthrough</li><li>Risk-management basics</li><li>Study-plan support</li></ul></div>
+          <form class="panel guidance-form" id="guidanceForm"><div class="eyebrow">REQUEST A SESSION</div><h3>Let's plan your next step.</h3><label class="field-label" for="guideName">Your name</label><input id="guideName" required placeholder="Enter your name"><label class="field-label" for="guideTopic">What would you like help with?</label><select id="guideTopic"><option>Stock market basics</option><option>Understanding charts</option><option>Risk management</option><option>Using the practice simulator</option><option>Building a learning routine</option></select><label class="field-label" for="guideTime">Preferred time</label><select id="guideTime"><option>Morning (9 AM – 12 PM)</option><option>Afternoon (12 PM – 4 PM)</option><option>Evening (4 PM – 8 PM)</option></select><label class="field-label" for="guideMessage">Anything else? (optional)</label><textarea id="guideMessage" rows="3" placeholder="Tell us what you are finding difficult..."></textarea><button class="primary-button full-button" type="submit">Send guidance request →</button><p class="micro-note">Demo only: request is saved in this browser, not sent to a mentor.</p><div id="guidanceResult" class="form-result" aria-live="polite"></div></form></div>
+      </section>
+
+      <section class="page" id="page-support">
+        <div class="page-heading"><div class="eyebrow">WE'RE HERE TO HELP</div><h1>Help & support</h1><p class="subhead">Find answers or create a support ticket about your learning experience.</p></div>
+        <div class="support-grid"><div><div class="support-card"><span class="support-icon">✳</span><h3>How can we help?</h3><p>Tell us what went wrong or what you need explained. Your demo ticket will appear in your local inbox.</p><div class="support-hours"><b>Customer care</b><span>Prototype inbox · Not staffed</span></div></div><div class="faq-panel panel"><h3>Quick answers</h3><details><summary>Is this real-money trading?</summary><p>No. All trades use virtual funds and illustrative prices.</p></details><details><summary>How do I unlock the next stage?</summary><p>Complete the learning checks and practice milestones. Profit is not used as the sole unlock condition.</p></details><details><summary>Are the prices live?</summary><p>No. They are static sample prices for learning the order flow.</p></details></div></div>
+          <form class="panel support-form" id="supportForm"><div class="eyebrow">CUSTOMER CARE</div><h3>Submit a support ticket</h3><label class="field-label" for="supportEmail">Email address</label><input id="supportEmail" type="email" required placeholder="you@example.com"><label class="field-label" for="supportCategory">Topic</label><select id="supportCategory"><option>Account & profile</option><option>Learning modules</option><option>Practice trading</option><option>Video academy</option><option>Guidance request</option><option>Technical issue</option></select><label class="field-label" for="supportText">How can we help?</label><textarea id="supportText" required rows="5" placeholder="Describe your question or issue..."></textarea><button class="primary-button full-button" type="submit">Create ticket →</button><div id="supportResult" class="form-result" aria-live="polite"></div></form></div>
+        <section class="panel ticket-panel"><div class="section-heading"><div><div class="eyebrow">YOUR LOCAL INBOX</div><h3>Recent requests</h3></div></div><div id="ticketList"><div class="empty-state">No support requests yet.</div></div></section>
+      </section>
+
+      <footer class="footer"><span>TRADESTEP © 2026</span><span>Learn responsibly. Practise patiently. <b>✦</b></span><span>Educational simulation only</span></footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="lessonModal" aria-hidden="true"><div class="modal"><button class="modal-close" id="closeLesson" aria-label="Close">×</button><div class="eyebrow" id="lessonEyebrow">MODULE 01</div><h2 id="lessonTitle">Introduction to the stock market</h2><div id="lessonBody"></div><div class="quiz-box"><b>Quick knowledge check</b><p id="quizQuestion"></p><div id="quizOptions"></div><div id="quizFeedback" aria-live="polite"></div></div><button class="primary-button full-button" id="completeLesson" disabled>Complete lesson <span>→</span></button></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

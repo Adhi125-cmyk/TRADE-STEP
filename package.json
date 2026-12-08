@@ -1,14 +1,12 @@
 {
   "name": "tradestep",
   "version": "1.0.0",
-  "private": true,
-  "description": "TRADESTEP \u2014 beginner-first Indian stock market learning and paper-trading platform",
+  "description": "TRADESTEP - Learn, Practice, Trade",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "start": "node server.js"
   },
   "dependencies": {
-    "express": "^5.1.0"
+    "express": "4.21.2"
   }
 }

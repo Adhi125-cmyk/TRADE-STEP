@@ -61,3 +61,4 @@ The simulator gradually expands the illustrative share-price range as learners c
 5. Level 5: Up to ₹10,000
 
 After all 10 learning modules are completed, the learner graduates from staged restrictions and can place virtual buy or sell orders for any instrument available in the simulator. This remains paper trading only; it does not place real-money orders.
+TRADESTEP deployment update
